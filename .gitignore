@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+agent/.env
+
+# Build outputs
+client/dist/
+server/dist/
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Python / Agent
+agent/__pycache__/
+agent/.venv/
+*.pyc
+
+# Local MongoDB test data (if created locally)
+data/
